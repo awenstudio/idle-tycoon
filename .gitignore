@@ -1,0 +1,26 @@
+# Cocos Creator
+library/
+temp/
+local/
+build/
+profiles/
+native/
+*.DS_Store
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
